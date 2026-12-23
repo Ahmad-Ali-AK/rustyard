@@ -2320,3 +2320,10 @@ name = "Geek Uninstaller"
 aliases = ["GeekUninstaller"]
 apps = ["Geek Uninstaller"]
 os = ["windows"]
+
+[[incumbent]]
+id = "popclip"
+name = "PopClip"
+maker = "Pilotmoon Software"
+apps = ["PopClip"]
+os = ["macos"]

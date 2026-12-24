@@ -2335,3 +2335,16 @@ aliases = ["network-manager-applet", "nm-connection-editor", "network-manager-gn
 commands = ["nm-applet", "nm-connection-editor"]
 apps = ["Advanced Network Configuration"]
 os = ["linux"]
+
+[[incumbent]]
+id = "terraria"
+name = "Terraria"
+maker = "Re-Logic"
+apps = ["Terraria"]
+
+[[incumbent]]
+id = "craft-the-world"
+name = "Craft The World"
+maker = "Dekovir"
+apps = ["Craft The World"]
+os = ["windows", "macos"]

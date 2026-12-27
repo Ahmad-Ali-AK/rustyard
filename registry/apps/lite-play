@@ -1,0 +1,7 @@
+name = "LitePlay"
+repo = "https://github.com/Ahmad-Ali-AK/LitePlay"
+description = "Lightweight media player built in Rust"
+categories = ["media", "player"]
+license = "Apache-2.0"
+# binary = "liteplay"
+# version = "0.1.0"

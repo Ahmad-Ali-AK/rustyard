@@ -141,7 +141,7 @@ fn scan_offered(app: &App, vt: &mut dyn review::Scanner, budget: &mut u32) -> Sc
             unscanned.push(f.name);
             continue;
         }
-        let verdict = review::scan_file(&f, vt, 0).1;
+        let verdict = review::look_up_or_upload(&f, vt).1;
         let requests = if matches!(verdict, review::Verdict::Done(_)) {
             1
         } else {
@@ -154,7 +154,9 @@ fn scan_offered(app: &App, vt: &mut dyn review::Scanner, budget: &mut u32) -> Sc
                 only_defender &= scan.only_defender();
                 flagged.push(format!("{} ({} of {} engines)", f.name, scan.flagged, scan.engines));
             }
-            review::Verdict::Pending | review::Verdict::Failed(_) => unscanned.push(f.name),
+            review::Verdict::Pending | review::Verdict::OutOfBudget | review::Verdict::Failed(_) => {
+                unscanned.push(f.name)
+            }
         }
     }
     Scans {

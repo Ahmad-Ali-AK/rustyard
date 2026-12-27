@@ -15,6 +15,7 @@ on:
       - "!registry/claims/**"
       - "!registry/features.toml"
       - "!registry/incumbents.toml"
+      - "!registry/languages.toml"
       - "!site/**"
       - site/install.ps1
       - site/art/band.svg
@@ -29,8 +30,6 @@ on:
       - "!.github/workflows/ops-alert.yml"
       - "!.github/workflows/readme-pictures.yml"
       - "!.github/workflows/release.yml"
-      - "!.github/workflows/review.yml"
-      - "!.github/workflows/review-recheck.yml"
       - "!.github/workflows/semantic-release.yml"
       - "!.github/workflows/site-search.yml"
       - "!.github/workflows/thanks.yml"
@@ -49,6 +48,7 @@ on:
       - "!registry/claims/**"
       - "!registry/features.toml"
       - "!registry/incumbents.toml"
+      - "!registry/languages.toml"
       - "!site/**"
       - site/install.ps1
       - site/art/band.svg
@@ -63,8 +63,6 @@ on:
       - "!.github/workflows/ops-alert.yml"
       - "!.github/workflows/readme-pictures.yml"
       - "!.github/workflows/release.yml"
-      - "!.github/workflows/review.yml"
-      - "!.github/workflows/review-recheck.yml"
       - "!.github/workflows/semantic-release.yml"
       - "!.github/workflows/site-search.yml"
       - "!.github/workflows/thanks.yml"

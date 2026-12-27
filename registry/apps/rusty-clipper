@@ -1,0 +1,7 @@
+name = "Rusty-Clipper"
+repo = "https://github.com/Ahmad-Ali-AK/Rusty-Clipper"
+description = "Clipboard utility built in Rust"
+categories = ["utility", "clipboard"]
+binary = "rusty-clipper"
+license = "Apache-2.0"
+version = "0.1.0"

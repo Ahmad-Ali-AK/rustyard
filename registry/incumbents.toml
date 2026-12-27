@@ -964,6 +964,12 @@ name = "ccache"
 commands = ["ccache"]
 
 [[incumbent]]
+id = "sccache"
+name = "sccache"
+maker = "Mozilla"
+commands = ["sccache"]
+
+[[incumbent]]
 id = "tig"
 name = "tig"
 commands = ["tig"]
@@ -2420,4 +2426,25 @@ name = "SignalRGB"
 maker = "WhirlwindFX"
 aliases = ["Signal RGB"]
 apps = ["SignalRGB"]
+os = ["windows"]
+
+[[incumbent]]
+id = "snipping-tool"
+name = "Snipping Tool"
+maker = "Microsoft"
+aliases = ["Snip & Sketch", "Windows Snipping Tool"]
+apps = ["Snipping Tool"]
+os = ["windows"]
+
+[[incumbent]]
+id = "glasswire"
+name = "GlassWire"
+apps = ["GlassWire"]
+os = ["windows"]
+
+[[incumbent]]
+id = "netlimiter"
+name = "NetLimiter"
+maker = "Locktime Software"
+apps = ["NetLimiter"]
 os = ["windows"]

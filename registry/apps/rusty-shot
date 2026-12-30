@@ -1,0 +1,6 @@
+name = "Rusty-Shot"
+repository = "https://github.com/Ahmad-Ali-AK/Rusty-Shot"
+description = "A screenshot  manager for Linux in the style of Windows 10."
+category = "utilities"
+gui = true
+keywords = ["Snip & Sketch", "", "screenshots", "gtk"]

@@ -1,3 +1,6 @@
 name = "Rusty-Clipper"
 repository = "https://github.com/Ahmad-Ali-AK/Rusty-Clipper"
+description = "A clipboard manager for Linux with screenshot history, pinned items and search, in the style of Windows 10."
 category = "utilities"
+gui = true
+keywords = ["clipboard", "clipboard history", "screenshots", "gtk"]

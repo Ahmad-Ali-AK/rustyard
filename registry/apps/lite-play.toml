@@ -1,3 +1,6 @@
 name = "LitePlay"
 repository = "https://github.com/Ahmad-Ali-AK/LitePlay"
 category = "media"
+keywords = ["media-player", "video-player", "audio-player", "gtk4", "libmpv", "lightweight", "themes"]
+gui = true
+icon = "https://raw.githubusercontent.com/Ahmad-Ali-AK/LitePlay/main/liteplay.svg"

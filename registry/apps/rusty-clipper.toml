@@ -1,3 +1,6 @@
 name = "Rusty-Clipper"
 repository = "https://github.com/Ahmad-Ali-AK/Rusty-Clipper"
 category = "utilities"
+keywords = ["clipboard", "clipboard-manager", "copy-paste", "history", "productivity", "utility"]
+gui = true
+icon = "https://raw.githubusercontent.com/Ahmad-Ali-AK/Rusty-Clipper/main/rusty-clipper.png"
